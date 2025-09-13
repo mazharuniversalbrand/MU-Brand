@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MU Fashion - Elevate Your Style</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">MU Fashion</div>
+      <ul>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="hero">
+    <h1>Elevate Your Style</h1>
+    <p>Discover the latest trends and timeless designs with MU Fashion.</p>
+    <a href="#collections" class="btn hero-btn">Shop Collections</a>
+  </section>
+  <section id="collections" class="collections">
+    <div class="collection-card">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Modern Apparel"/>
+      <h2>Modern Apparel</h2>
+      <p>Bold hues, sleek silhouettes—make a statement this season.</p>
+    </div>
+    <div class="collection-card">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=80" alt="Classic Elegance"/>
+      <h2>Classic Elegance</h2>
+      <p>Timeless pieces crafted with exquisite detail and care.</p>
+    </div>
+    <div class="collection-card">
+      <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Accessories"/>
+      <h2>Accessories</h2>
+      <p>Complete your look with the latest bags, shoes, and jewelry.</p>
+    </div>
+  </section>
+  <section id="about" class="about">
+    <h2>About MU Fashion</h2>
+    <p>MU Fashion brings you designer apparel and accessories inspired by global trends, with a passion for quality and creativity.</p>
+  </section>
+  <footer>
+    <p>© 2025 MU Fashion. All rights reserved.</p>
+  </footer>
+</body>
+</html>
